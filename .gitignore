@@ -1,0 +1,4 @@
+# Rebuilt by build.sh and install.sh
+build/
+__pycache__/
+*.pyc

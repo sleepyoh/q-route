@@ -1,0 +1,494 @@
+{"parts": {
+ "Magma Sphere": [
+  {"label": "Tainted Meat (10)", "item": "records/items/questitems/quest_areah_taintedmeat.dbr", "until": "item:records/items/questitems/quest_areah_taintedmeat.dbr*10", "together": true},
+  {"label": "Inert Sphere", "item": "records/items/crafting/materials/craft_sphereinactive.dbr", "until": "item:records/items/crafting/materials/craft_sphereinactive.dbr", "together": true},
+  {"label": "Purifying Altar: offer sphere and meat", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_burntofferingsaltar_01.dbr", "records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_burntofferingsaltar_02.dbr"], "until": "item:records/items/crafting/materials/craft_sphereactive.dbr"}]},
+"chains": [
+ {"quest": "quests/bountiesgdx3/bq_av01.qst", "task": 3964424192, "objective": 0,
+  "why": "All five old reliquaries give GDX3_DEATHROOM_CLEARED, so the helper marks the nearest one; this bounty is for one dungeon only.",
+  "stages": [
+   {"label": "Steps of Torment: Chamber of Souls", "records": ["records/items/lootchests/d01_chest_stepsoftormentrooma01.dbr"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av02.qst", "task": 2507287552, "objective": 0,
+  "why": "All five old reliquaries give GDX3_DEATHROOM_CLEARED, so the helper marks the nearest one; this bounty is for one dungeon only.",
+  "stages": [
+   {"label": "Bastion of Chaos: Fields of Despair", "records": ["records/items/lootchests/d01_chest_bastionofchaos_gauntlet.dbr"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av03.qst", "task": 2056353280, "objective": 0,
+  "why": "All five old reliquaries give GDX3_DEATHROOM_CLEARED, so the helper marks the nearest one; this bounty is for one dungeon only.",
+  "stages": [
+   {"label": "Port Valbury: Flames of Valbury", "records": ["records/items/lootchests/d01_chest_aetherialroguelike_gauntlet_01.dbr"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av04.qst", "task": 3822090752, "objective": 0,
+  "why": "All five old reliquaries give GDX3_DEATHROOM_CLEARED, so the helper marks the nearest one; this bounty is for one dungeon only.",
+  "stages": [
+   {"label": "Ancient Grove: Trial of Corruption", "records": ["records/items/lootchests/d01_chest_beastroguelike_gauntlet_01.dbr"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av05.qst", "task": 2348722432, "objective": 0,
+  "why": "All five old reliquaries give GDX3_DEATHROOM_CLEARED, so the helper marks the nearest one; this bounty is for one dungeon only.",
+  "stages": [
+   {"label": "Tomb of the Heretic: Hungering Darkness", "records": ["records/items/lootchests/d01_chest_tombroguelike_gauntlet_01.dbr"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av05.qst", "task": 2348722432, "objective": 1,
+  "why": "Kill-the-magi is tracked only by a script token, so the helper shows nothing.",
+  "stages": [
+   {"label": "Korvan Magi", "records": ["records/creatures/enemies/boss&quest/eldritcharmor_roguelikemagi_01.dbr", "records/creatures/enemies/boss&quest/eldritcharmor_roguelikemagi_02.dbr"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av07.qst", "task": 3703362560, "objective": 0,
+  "why": "Kill 200 of a faction, anywhere. These riftgates have the most spawn points of it around them.",
+  "stages": [
+   {"label": "Aetherials: good farming spot", "riftgates": ["Malmouth Crown Hill Rift", "Burrwitch Village Rift", "Malmouth Outskirts Rift"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av08.qst", "task": 4045639936, "objective": 0,
+  "why": "Kill 200 of a faction, anywhere. These riftgates have the most spawn points of it around them.",
+  "stages": [
+   {"label": "Chthonians: good farming spot", "riftgates": ["Blood Grove Rift", "Necropolis Interior Rift", "Darkvale Gate Rift"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av09.qst", "task": 2300608512, "objective": 0,
+  "why": "Kill 200 of a faction, anywhere. These riftgates have the most spawn points of it around them.",
+  "stages": [
+   {"label": "Eldritch: good farming spot", "riftgates": ["Korvan City Rift", "Tomb of the Eldritch Sun Rift", "Cairan Docks Rift"]}]},
+ {"quest": "quests/bountiesgdx3/bq_av10.qst", "task": 3031344384, "objective": 0,
+  "why": "The helper marks reliquaries in five other dungeons; this bounty is in Drang'Gal Fortress.",
+  "stages": [
+   {"label": "Drang'Gal Fortress: Slaughter Pit", "records": ["records/triggervolumesgdx3/boxtrigger_oneshot_areah_roguelike01_gauntletevent.dbr"]}]},
+ {"quest": "quests/gdareab/sq_clearingtheway.qst", "task": 85708320, "objective": 1,
+  "why": "The blockade objective keeps pointing at Dynamite pickups even when the player holds Dynamite; it never points to the detonation site.",
+  "stages": [
+   {"label": "Dynamite", "own": true, "until": "item:records/items/questitems/quest_dynamite.dbr"},
+   {"label": "Detonation site at the barricade", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_detonationsite_clearingtheway.dbr"], "until": "ROVERS_BLOCKADECLEARED"}]},
+ {"quest": "quests/gdareab/sq_cronleysecret.qst", "task": 1259301120, "objective": 0,
+  "why": "Shows nothing; the choice is made by using the Aether Cluster in Cronley's Hideout.",
+  "stages": [
+   {"label": "Aether Cluster in Cronley's Hideout", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_crystal_cronleysecret.dbr"], "until": ["HS_CRONLEYCRYSTAL_DESTROY", "HS_CRONLEYCRYSTAL_KEEP"]}]},
+ {"quest": "quests/gdareab/sq_cronleysecret.qst", "task": 2906914560, "objective": 0,
+  "why": "Shows nothing; the choice is made by using the Aether Cluster in Cronley's Hideout.",
+  "stages": [
+   {"label": "Aether Cluster in Cronley's Hideout", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_crystal_cronleysecret.dbr"], "until": ["HS_CRONLEYCRYSTAL_DESTROY", "HS_CRONLEYCRYSTAL_KEEP"]}]},
+ {"quest": "quests/gdareab/sq_findelsa.qst", "task": 806820032, "objective": 0,
+  "why": "Helper leads to Darius Cronley, but the objective is met by talking to Elsa, who stands alive in Old Arkovia (Region0B072). Killing Darius is only the alternative.",
+  "stages": [
+   {"label": "Elsa", "records": ["records/creatures/npcs/questnpcs/gdareab/npc_elsa_01.dbr"], "until": ["ELSA_FOUND", "CRONLEY_SLAIN"]}]},
+ {"quest": "quests/gdareab/sq_roverlegacy.qst", "task": 2135619968, "objective": 2,
+  "why": "Leads to the Shrine for the Ancient Heart, but the heart is a monster/boss drop needed before the shrine can be repaired.",
+  "stages": [
+   {"label": "Ancient Heart (boss drop)", "records": ["records/creatures/enemies/boss&quest/smugglerbasin_dranghoul.dbr", "records/creatures/enemies/boss&quest/dranghoul_jaggedwaste.dbr", "records/creatures/enemies/boss&quest/dermapteran_madqueen.dbr", "records/creatures/enemies/boss&quest/dermapteran_vizier01.dbr", "records/creatures/enemies/boss&quest/dermapteran_vizier02.dbr", "records/creatures/enemies/boss&quest/dermapteran_vizier03.dbr", "records/creatures/enemies/boss&quest/lizard_desertboss.dbr"], "until": "item:records/items/crafting/materials/craft_ancientheart.dbr"},
+   {"label": "Shrine of Mogdrogen", "own": true}]},
+ {"quest": "quests/gdareab/sq_roverlegacy.qst", "task": 2135619968, "objective": 3,
+  "why": "Points at the Shrine from the start, where nothing can be done until both shrine parts and an Ancient Heart are held.",
+  "stages": [
+   {"label": "Shrine of Mogdrogen: restore", "records": ["records/interactive/devotionshrine_mogdrogen.dbr"], "until": "MOGDROGENSHRINE_REPAIRED"}]},
+ {"quest": "quests/gdareac/mq_aetherialfarm.qst", "task": 168249072, "objective": 0,
+  "why": "Helper shows nothing: the boss is not placed, a script creates it at the barn when the trigger destroys the barn door.",
+  "stages": [
+   {"label": "Aetherial Amalgamation (barn in Gruesome Harvest)", "records": ["records/storyelements/scriptentity/areac_aetherialfarm_boss.dbr"]}]},
+ {"quest": "quests/gdareac/mq_cullingtheswarm.qst", "task": 3319261696, "objective": 0,
+  "why": "Helper also offers Rashalga, the Mad Queen, in a different cave; she does not count for this step.",
+  "stages": [
+   {"label": "Swarm Queen Ravna", "records": ["records/proxies/poolsdeathspawn/dp_dermapteranqueenphase2.dbr"]}]},
+ {"quest": "quests/gdareac/mq_northgates.qst", "task": 488438624, "objective": 0,
+  "why": "Helper follows Blood Harvest, which lies beyond the closed north doors. The token is given by talking to Ulgrim (starts Allies Among the Ashes, which opens the doors).",
+  "stages": [
+   {"label": "Debrief Ulgrim (balcony)", "records": ["records/creatures/npcs/questnpcs/gdareac/npc_ulgrim_04.dbr"], "until": "AREAC_CULTISTDOORS_OPEN"}]},
+ {"quest": "quests/gdareac/sq_cannons.qst", "task": 2542239488, "objective": 0,
+  "why": "Helper leads straight to the cannons, but the claim option is refused while the Herald of Flame lives.",
+  "stages": [
+   {"label": "Kill the Herald of Flame", "records": ["records/creatures/enemies/boss&quest/aetherialobelisk_00.dbr"], "until": "AREAC_HERALDSLAIN"},
+   {"own": true}]},
+ {"quest": "quests/gdareac/sq_hiddenwealth.qst", "task": 3453508864, "objective": 0,
+  "why": "Helper leads to the locked chest; it needs 1 Dynamite and the detonation site first. It also lists Rictor's Stash in Malmouth, which belongs to another quest.",
+  "stages": [
+   {"label": "Dynamite (1)", "records": ["records/items/questitems/quest_dynamite.dbr"], "until": ["item:records/items/questitems/quest_dynamite.dbr", "HIDDENWEALTH_BLOCKADECLEARED"]},
+   {"label": "Detonation Site: clear the avalanche", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_detonationsite_hiddenwealth.dbr"], "until": "HIDDENWEALTH_BLOCKADECLEARED"},
+   {"label": "Hidden Wealth chest", "records": ["records/items/lootchests/oneshotchests/d15_oneshotchest_hiddenwealth.dbr"]}]},
+ {"quest": "quests/gdareac/sq_necros02_sealsofbinding.qst", "task": 2127734656, "objective": 0,
+  "why": "Helper shows nothing, although the seals drop from Bloodsworn cultists (and Bolvar) and the journal points at the Blood Grove cult camps.",
+  "stages": [
+   {"label": "Chthonic Seals of Binding (3): Cult of Ch'thon", "records": ["records/creatures/enemies/humanchthonic_cultist_b02.dbr", "records/creatures/enemies/humanchthonic_cultist_b03.dbr", "records/creatures/enemies/humanchthonic_cultist_c02.dbr", "records/creatures/enemies/humanchthonic_cultistf_b02.dbr", "records/creatures/enemies/humanchthonic_cultistf_b03.dbr", "records/creatures/enemies/humanchthonic_cultistf_c02.dbr", "records/creatures/enemies/boss&quest/cultist_captain_01.dbr"], "until": "item:records/items/crafting/materials/craft_cultistseal.dbr*3"}]},
+ {"quest": "quests/gdareac/sq_trappedandalone.qst", "task": 1681888128, "objective": 0,
+  "why": "Both the crypt and the Rover Camp placements are candidates for this step, but the demon only appears at one of them per branch; the nearest may be the wrong one.",
+  "stages": [
+   {"label": "Ballog'Nath in the Buried Crypt", "records": ["records/storyelements/scriptentity/areac_trappedandalone_demon_cave01.dbr"]}]},
+ {"quest": "quests/gdareac/sq_trappedandalone.qst", "task": 2314476032, "objective": 0,
+  "why": "Both the crypt and the Rover Camp placements are candidates for this step, but the demon only appears at one of them per branch; the nearest may be the wrong one.",
+  "stages": [
+   {"label": "Ballog'Nath at the Rover Camp", "records": ["records/storyelements/scriptentity/areac_trappedandalone_demon_village01.dbr"]}]},
+ {"quest": "quests/gdareac/sq_zealots01_proveyourselftothecause.qst", "task": 1600710272, "objective": 0,
+  "why": "Helper shows nothing, although the seals drop from Bloodsworn cultists (and Bolvar) and the journal points at the Blood Grove cult camps.",
+  "stages": [
+   {"label": "Chthonic Seals of Binding (3): Cult of Ch'thon", "records": ["records/creatures/enemies/humanchthonic_cultist_b02.dbr", "records/creatures/enemies/humanchthonic_cultist_b03.dbr", "records/creatures/enemies/humanchthonic_cultist_c02.dbr", "records/creatures/enemies/humanchthonic_cultistf_b02.dbr", "records/creatures/enemies/humanchthonic_cultistf_b03.dbr", "records/creatures/enemies/humanchthonic_cultistf_c02.dbr", "records/creatures/enemies/boss&quest/cultist_captain_01.dbr"], "until": "item:records/items/crafting/materials/craft_cultistseal.dbr*3"}]},
+ {"quest": "quests/gdareac/sq_zealots07_kymonsecret.qst", "task": 1459523072, "objective": 0,
+  "why": "The boss is behind a false wall that a loose torch opens. Nothing tells when it is open, so both are marked, nearest first.",
+  "stages": [
+   {"own": true, "records": ["records/storyelements/questassets/kymonsecret_torchlever.dbr"]}]},
+ {"quest": "quests/gdaread/mq_necropolis.qst", "task": 3537216000, "objective": 0,
+  "why": "Helper shows nothing. Walking up to the inner riftgate starts a wave event that gives the token.",
+  "stages": [
+   {"label": "Necropolis riftgate: approach it and survive 3 waves", "records": ["records/triggervolumes/boxtrigger_oneshot_aread_necropolisriftgate_waveevent.dbr"], "until": "NECROPOLIS_RIFTGATE_SECURED"}]},
+ {"quest": "quests/gdaread/sq_exile01.qst", "task": 352436320, "objective": 0,
+  "why": "Helper marks the Fort Ikon Prison entrance for this material; standing there cannot give it. It drops from monsters elsewhere.",
+  "stages": [
+   {"label": "Ancient Heart", "records": ["records/creatures/enemies/boss&quest/troll_smugglerpass.dbr", "records/creatures/enemies/boss&quest/troll_gulgoth.dbr", "records/creatures/enemies/boss&quest/troll_swampking.dbr", "records/creatures/enemies/boss&quest/rifthound_eastswamp_cliffs.dbr", "records/creatures/enemies/boss&quest/dranghoul_eastmarsh_01.dbr", "records/creatures/enemies/boss&quest/prawncave_mountaindeeps_01.dbr", "records/creatures/enemies/boss&quest/yeti_asterkarnmountains_01.dbr"], "until": "item:records/items/crafting/materials/craft_ancientheart.dbr"}]},
+ {"quest": "quests/gdaread/sq_exile01.qst", "task": 352436320, "objective": 1,
+  "why": "Helper marks the Fort Ikon Prison entrance for this material; standing there cannot give it. It drops from monsters elsewhere.",
+  "stages": [
+   {"label": "Blood of Ch'thon", "records": ["records/creatures/enemies/boss&quest/cultistdungeon_sectleader.dbr", "records/creatures/enemies/boss&quest/cultist_burrwitchcathedral_01.dbr", "records/creatures/enemies/boss&quest/cultist_captain_01.dbr", "records/creatures/enemies/boss&quest/cultist_captain_02.dbr", "records/creatures/enemies/boss&quest/cultist_cultleader_01.dbr", "records/creatures/enemies/boss&quest/chthonian_kymonsecret_01.dbr"], "until": "item:records/items/crafting/materials/craft_bloodchthon.dbr"}]},
+ {"quest": "quests/gdaread/sq_exile01.qst", "task": 352436320, "objective": 2,
+  "why": "Helper marks the Fort Ikon Prison entrance for this material; standing there cannot give it. It drops from monsters elsewhere.",
+  "stages": [
+   {"label": "Tainted Brain Matter", "records": ["records/creatures/enemies/boss&quest/banditleader_darius.dbr", "records/creatures/enemies/boss&quest/trollhalfcorrupted_harrath_01.dbr", "records/creatures/enemies/boss&quest/aetherial_fleshhulk_mine.dbr", "records/creatures/enemies/boss&quest/aetherialcorruption_intro.dbr", "records/creatures/enemies/boss&quest/aetherialcommander_01.dbr"], "until": "item:records/items/crafting/materials/craft_taintedbrain.dbr"}]},
+ {"quest": "quests/gdaread/sq_exile03.qst", "task": 1172335744, "objective": 0,
+  "why": "Behind a sealed gate that takes a Skeleton Key and opens once its guardian is dead. The game does not record that, so the label says it.",
+  "stages": [
+   {"label": "Shade of Elnadrin (bring a Skeleton Key)", "own": true}]},
+ {"quest": "quests/gdaread/sq_exile04.qst", "task": 3805252352, "objective": 0,
+  "why": "Behind a sealed gate that takes a Skeleton Key and opens once its guardian is dead. The game does not record that, so the label says it.",
+  "stages": [
+   {"label": "Galar'Bargok (bring a Skeleton Key)", "own": true}]},
+ {"quest": "quests/gdaread/sq_exile05.qst", "task": 1111803776, "objective": 0,
+  "why": "Behind a sealed gate that takes a Skeleton Key and opens once its guardian is dead. The game does not record that, so the label says it.",
+  "stages": [
+   {"label": "Dynamite (3)", "item": "records/items/questitems/quest_dynamite.dbr", "until": ["item:records/items/questitems/quest_dynamite.dbr*3", "CONFLAGRATION_BLOCKADECLEARED"]},
+   {"label": "Conflagration crystals (blow up with 3 Dynamite)", "records": ["records/storyelements/scriptentity/areac_conflagration_detonationsite.dbr"], "until": "CONFLAGRATION_BLOCKADECLEARED"},
+   {"label": "Archivist Thelon (bring a Skeleton Key)", "own": true}]},
+ {"quest": "quests/gdareae/mq_barrowholmhostile.qst", "task": 2889666048, "objective": 0,
+  "why": "Hostile path: helper marks Namadea (behind the locked cellar) and Scorv's chest, which stays locked; the player needs Scorv's key and the cellar door first.",
+  "stages": [
+   {"label": "Kill Scorv for the cellar key", "records": ["records/creatures/enemies/faction/cult_wraith_villageleader_01.dbr"], "until": ["item:records/items/questitems/quest_areae_barrowholm_cellarkey.dbr", "AREAE_VILLAGECELLAR_UNLOCKED"]},
+   {"label": "Unlock the cellar door", "records": ["records/level art/undergrounds/doorobjects/ugdoor_areae_wendigobasement_door.dbr"], "until": "AREAE_VILLAGECELLAR_UNLOCKED"},
+   {"label": "Namadea (Ugdenbog Fetish)", "records": ["records/creatures/enemies/boss&quest/wendigo_ancient_namadea.dbr"], "until": "item:records/items/questitems/quest_areae_covenritual_01.dbr"}]},
+ {"quest": "quests/gdareae/mq_intojawsofmadness.qst", "task": 2483374336, "objective": 0,
+  "why": "Helper shows nothing; a trigger volume in the void gives the token.",
+  "stages": [
+   {"label": "Entrance to the Void's Edge", "records": ["records/triggervolumes/boxtrigger_oneshot_areaf_voidedgefound.dbr"], "until": "AREAE_VOIDEDGEFOUND"}]},
+ {"quest": "quests/gdareae/mq_seekingulgrimpast.qst", "task": 2889666048, "objective": 0, "unless": "AREAE_VILLAGEHOSTILE",
+  "why": "Runs alongside the Barrowholm quest and marks both the locked chest and Namadea, whatever path was chosen.",
+  "stages": [
+   {"label": "Help Barrowholm (or take the hostile path)", "records": ["records/creatures/npcs/questnpcs/gdareae/npc_ugdenbogtyvald_01.dbr", "records/creatures/npcs/questnpcs/gdareae/npc_ugdenbogjordyth_01.dbr"], "until": "AREAE_VILLAGEHELPED"},
+   {"label": "Scorv's Stash", "records": ["records/items/lootchests/questchests/areae_scorvchest.dbr"], "until": "item:records/items/questitems/quest_areae_covenritual_01.dbr"}]},
+ {"quest": "quests/gdareae/mq_seekingulgrimpast.qst", "task": 2889666048, "objective": 0, "if": "AREAE_VILLAGEHOSTILE",
+  "why": "Hostile path: helper marks Namadea (behind the locked cellar) and Scorv's chest, which stays locked; the player needs Scorv's key and the cellar door first.",
+  "stages": [
+   {"label": "Kill Scorv for the cellar key", "records": ["records/creatures/enemies/faction/cult_wraith_villageleader_01.dbr"], "until": ["item:records/items/questitems/quest_areae_barrowholm_cellarkey.dbr", "AREAE_VILLAGECELLAR_UNLOCKED"]},
+   {"label": "Unlock the cellar door", "records": ["records/level art/undergrounds/doorobjects/ugdoor_areae_wendigobasement_door.dbr"], "until": "AREAE_VILLAGECELLAR_UNLOCKED"},
+   {"label": "Namadea (Ugdenbog Fetish)", "records": ["records/creatures/enemies/boss&quest/wendigo_ancient_namadea.dbr"], "until": "item:records/items/questitems/quest_areae_covenritual_01.dbr"}]},
+ {"quest": "quests/gdareae/sq_bloodsworndamned.qst", "task": 1597316608, "objective": 0,
+  "why": "Helper shows nothing for destroying the Runed Crystal that frees the Bloodsworn.",
+  "stages": [
+   {"label": "Runed Crystal (destroy it)", "records": ["records/storyelements/questassets/areae_bloodsworndamned_obsidianrune.dbr"], "until": "AREAE_BLOODSWORN_RELEASED"}]},
+ {"quest": "quests/gdareae/sq_cleansethecorruption.qst", "task": 3964424192, "objective": 0,
+  "why": "Behind a sealed gate that takes a Skeleton Key and opens once its guardian is dead. The game does not record that, so the label says it.",
+  "stages": [
+   {"label": "Gargabol (bring a Skeleton Key)", "own": true}]},
+ {"quest": "quests/gdareae/sq_coven02.qst", "task": 2733692160, "objective": 1,
+  "why": "Helper mixes the Horn and Ugdenbloom targets: it marks golems and basilisks, which never drop the Leafmane horn.",
+  "stages": [
+   {"label": "Leafmane Alpha (Horn)", "records": ["records/creatures/enemies/yetiswamp_c01_questdropper.dbr", "records/creatures/enemies/yetiswamp_c01.dbr", "records/creatures/enemies/hero/yetiswamp_h01.dbr", "records/creatures/enemies/hero/yetiswamp_h02.dbr", "records/creatures/enemies/hero/yetiswamp_h03.dbr", "records/creatures/enemies/hero/yetiswamp_h04.dbr", "records/creatures/enemies/hero/yetiswamp_h05.dbr"], "until": "item:records/items/questitems/quest_areae_coven_material_02.dbr"}]},
+ {"quest": "quests/gdareae/sq_coven02.qst", "task": 2733692160, "objective": 2,
+  "why": "Helper also marks Leafmane Alphas and basilisks for Ugdenbloom, which do not drop it.",
+  "stages": [
+   {"label": "Ugdenbloom (Ugdenbog golems)", "records": ["records/creatures/enemies/hero/swampgolem_h01.dbr", "records/creatures/enemies/hero/swampgolem_h02.dbr", "records/creatures/enemies/hero/swampgolem_h03.dbr", "records/creatures/enemies/hero/swampgolem_h04.dbr", "records/creatures/enemies/boss&quest/swampgolem_bargoll.dbr", "records/creatures/enemies/swampgolem_c01.dbr"], "until": "item:records/items/crafting/materials/craft_ugdenbloom.dbr"}]},
+ {"quest": "quests/gdareae/sq_gloomwaldstash.qst", "task": 1019593536, "objective": 0,
+  "why": "Helper leads to the chest, which is behind rocks that need 1 Dynamite at a detonation site.",
+  "stages": [
+   {"label": "Dynamite (1)", "item": "records/items/questitems/quest_dynamite.dbr", "until": ["item:records/items/questitems/quest_dynamite.dbr", "AREAE_GLOOMWALDSTASH_OPENED"]},
+   {"label": "Blow up the rocks", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areae_gloomwaldstash_detonationsite.dbr"], "until": "AREAE_GLOOMWALDSTASH_OPENED"},
+   {"label": "Stash chest", "own": true}]},
+ {"quest": "quests/gdareae/sq_wendigocult01.qst", "task": 3964424192, "objective": 0,
+  "why": "Each ward objective marks all three wards, including ones already restored; each objective has its own ward and token.",
+  "stages": [
+   {"label": "Northern ward", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areae_wendigoward01.dbr"], "until": "AREAE_WENDIGOWARD01_ACTIVE"}]},
+ {"quest": "quests/gdareae/sq_wendigocult01.qst", "task": 3964424192, "objective": 1,
+  "why": "Each ward objective marks all three wards, including ones already restored; each objective has its own ward and token.",
+  "stages": [
+   {"label": "Eastern ward", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areae_wendigoward02.dbr"], "until": "AREAE_WENDIGOWARD02_ACTIVE"}]},
+ {"quest": "quests/gdareae/sq_wendigocult01.qst", "task": 3964424192, "objective": 2,
+  "why": "Each ward objective marks all three wards, including ones already restored; each objective has its own ward and token.",
+  "stages": [
+   {"label": "Southern ward", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areae_wendigoward03.dbr"], "until": "AREAE_WENDIGOWARD03_ACTIVE"}]},
+ {"quest": "quests/gdareae/sq_wendigocult02.qst", "task": 3964424192, "objective": 0,
+  "why": "Helper leads to refugees in the Malmouth Sewer; the captives to rescue are in northern Ugdenbog.",
+  "stages": [
+   {"label": "Captive travelers in northern Ugdenbog", "records": ["records/creatures/npcs/questnpcs/gdareae/npc_travelercaptive_01.dbr", "records/creatures/npcs/questnpcs/gdareae/npc_travelercaptive_02.dbr"], "until": "AREAE_TRAVELERS01_RESCUED"}]},
+ {"quest": "quests/gdareae/sq_wendigocult02.qst", "task": 3964424192, "objective": 1,
+  "why": "Helper leads to refugees in the Malmouth Sewer; the captives to rescue are in northern Ugdenbog.",
+  "stages": [
+   {"label": "Captive travelers in northern Ugdenbog", "records": ["records/creatures/npcs/questnpcs/gdareae/npc_travelercaptive_03.dbr", "records/creatures/npcs/questnpcs/gdareae/npc_travelercaptive_04.dbr"], "until": "AREAE_TRAVELERS02_RESCUED"}]},
+ {"quest": "quests/gdareae/sq_wraithofugdenbog.qst", "task": 352436320, "objective": 0,
+  "why": "No mark for the Wendigo Spirit, and the helper sends the player to Ugdall before they have one.",
+  "stages": [
+   {"label": "Wendigo Spirit", "records": ["records/creatures/enemies/boss&quest/wendigo_ancient_namadea.dbr", "records/creatures/enemies/boss&quest/humanwendigo_darkwood_01.dbr", "records/creatures/enemies/boss&quest/wendigocannibal_packla.dbr"], "until": "item:records/items/crafting/materials/craft_wendigospirit.dbr"}]},
+ {"quest": "quests/gdareaf/mq_livingfactory.qst", "task": 1293631872, "objective": 0, "blocks": [1],
+  "why": "Marks the final boss Theodin together with the two guardians; the Sanctum stays shut until both guardians are dead.",
+  "stages": [
+   {"label": "Guardians of the Sanctum (kill both)", "records": ["records/creatures/enemies/boss&quest/aetherial_guardian01.dbr", "records/creatures/enemies/boss&quest/aetherial_guardian02.dbr"], "until": "AREAF_FACTORYBOSS_OPENED"}]},
+ {"quest": "quests/gdareaf/mq_livingfactory.qst", "task": 1293631872, "objective": 1,
+  "why": "Also marks the two guardians for the Shaper of Flesh objective; the nearest mark is a guardian room, not the boss.",
+  "stages": [
+   {"label": "Theodin Marcell", "records": ["records/creatures/enemies/boss&quest/aetherial_final01.dbr"]}]},
+ {"quest": "quests/gdareaf/mq_malmouth.qst", "task": 3207727360, "objective": 0,
+  "why": "'Secure a riftgate outside of Malmouth' leads to Bollag, who is across the closed river. The token comes from the wave fight at the outer bridge riftgate.",
+  "stages": [
+   {"label": "Outer bridge riftgate (start the wave fight)", "records": ["records/triggervolumes/boxtrigger_oneshot_malmouthbridge_portal.dbr"], "until": "AREAF_CITYGATESFOUND"}]},
+ {"quest": "quests/gdareaf/mq_someoneontheinside.qst", "task": 155099424, "objective": 0,
+  "why": "Marks the bridge controls, but the lever stays locked until Bollag, Keeper of the Gates (5 possible spots) is killed in the current session.",
+  "stages": [
+   {"records": ["records/creatures/enemies/boss&quest/aetherialcolossus_gatekeeper.dbr", "records/ui/mapaerial/poi/poi_areaf_bridgelever.dbr"], "until": "AREAF_MALMOUTHBRIDGELOWERED"}]},
+ {"quest": "quests/gdareaf/mq_tipofthespear.qst", "task": 2027399040, "objective": 2,
+  "why": "'Destroy the Gate' leads to the Resistance Bomb pickup, even after it is collected, instead of the gate's Detonation Site.",
+  "stages": [
+   {"label": "Crown Hill gate Detonation Site", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areaf_innercitygate_detonationsite.dbr"], "until": "AREAF_INNERCITYGATEDESTROYED"}]},
+ {"quest": "quests/gdareaf/sq_burnthewomb.qst", "task": 352436320, "objective": 0,
+  "why": "The spot to set on fire is put there by a script once Krieg is dead, so nothing was marked.",
+  "stages": [
+   {"label": "Birthing chamber: set it on fire", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areaf_burnthewomb.dbr"], "until": "AREAF_DESTROYEDTHEWOMB"}]},
+ {"quest": "quests/gdareaf/sq_cantleavethem.qst", "task": 3964424192, "objective": 0,
+  "why": "Target is inside the Fleshworks, whose entrance stays locked until the three vents of the main quest The Living Factory are destroyed.",
+  "stages": [
+   {"label": "Destroy the exhaust vents to open the Fleshworks", "records": ["records/storyelements/questassets/areaf_factoryvent01_break.dbr", "records/storyelements/questassets/areaf_factoryvent02_break.dbr", "records/storyelements/questassets/areaf_factoryvent03_break.dbr"], "until": "AREAF_FINALFACTORY"},
+   {"own": true}]},
+ {"quest": "quests/gdareaf/sq_madramblings.qst", "task": 352436320, "objective": 0,
+  "why": "Marks the catacomb torch lever (a loose script guess) as the source of Ivonda's Memory. The item drops from Ivonda's Chest in the Steelcap District; the lever is only unlocked once you have the note.",
+  "stages": [
+   {"label": "Ivonda's Chest (her note)", "records": ["records/items/lootchests/questchests/areaf_madramblings_notechest.dbr"], "until": ["item:records/items/questitems/quest_areaf_madramblings.dbr", "AREAF_MADRAMBLINGS_NOTEFOUND", "AREAF_MADRAMBLINGS_LOOTEDROOM"]}]},
+ {"quest": "quests/gdareaf/sq_malmouthsurvivors.qst", "task": 1019593536, "objective": 0,
+  "why": "Shows nothing; the step is finished by talking to Vivian again and opening the rift.",
+  "stages": [
+   {"label": "Vivian Neven: send her to the hideout", "records": ["records/creatures/npcs/questnpcs/gdareaf/npc_captive_sq_vivien_01.dbr"], "until": "AREAF_SQSURVIVORS_SAVED"}]},
+ {"quest": "quests/gdareaf/sq_peoplemalmouth02.qst", "task": 3964424192, "objective": 0,
+  "why": "Both supply stashes are marked for each objective, so an already claimed stash can stay the nearest mark for the other one.",
+  "stages": [
+   {"label": "Abandoned Weapons", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areaf_rebelweaponsupplies.dbr"], "until": "AREAF_REBEL_WEAPONS_CLAIMED"}]},
+ {"quest": "quests/gdareaf/sq_peoplemalmouth02.qst", "task": 3964424192, "objective": 1,
+  "why": "Both supply stashes are marked for each objective, so an already claimed stash can stay the nearest mark for the other one.",
+  "stages": [
+   {"label": "Abandoned Arcane Supplies", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areaf_rebelarcanesupplies.dbr"], "until": "AREAF_REBEL_ARCANE_CLAIMED"}]},
+ {"quest": "quests/gdareaf/sq_puppetmaster.qst", "task": 352436320, "objective": 0,
+  "why": "Target is inside the Fleshworks, whose entrance stays locked until the three vents of the main quest The Living Factory are destroyed.",
+  "stages": [
+   {"label": "Destroy the exhaust vents to open the Fleshworks", "records": ["records/storyelements/questassets/areaf_factoryvent01_break.dbr", "records/storyelements/questassets/areaf_factoryvent02_break.dbr", "records/storyelements/questassets/areaf_factoryvent03_break.dbr"], "until": "AREAF_FINALFACTORY"},
+   {"own": true}]},
+ {"quest": "quests/gdareaf/sq_puppetmaster.qst", "task": 3964424192, "objective": 0,
+  "why": "Target is inside the Fleshworks, whose entrance stays locked until the three vents of the main quest The Living Factory are destroyed.",
+  "stages": [
+   {"label": "Destroy the exhaust vents to open the Fleshworks", "records": ["records/storyelements/questassets/areaf_factoryvent01_break.dbr", "records/storyelements/questassets/areaf_factoryvent02_break.dbr", "records/storyelements/questassets/areaf_factoryvent03_break.dbr"], "until": "AREAF_FINALFACTORY"},
+   {"own": true}]},
+ {"quest": "quests/gdareaf/sq_stash.qst", "task": 1019593536, "objective": 0,
+  "why": "Leads straight to Rictor's chest, which is locked behind a barricade that needs 1 Dynamite at the Detonation Site next to it.",
+  "stages": [
+   {"label": "Dynamite (1)", "records": ["records/items/questitems/quest_dynamite.dbr"], "until": ["item:records/items/questitems/quest_dynamite.dbr", "AREAF_MALMOUTHSTASH_OPENED"]},
+   {"label": "Detonation Site: blow up the barricade", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areaf_malmouthstash_detonationsite.dbr"], "until": "AREAF_MALMOUTHSTASH_OPENED"},
+   {"own": true}]},
+ {"quest": "quests/gdareag/mq_05_theforgottengod.qst", "task": 919444736, "objective": 0,
+  "why": "Helper marks The Steward at the entrance, but the step completes only when the player walks to a trigger well inside the tomb after the guardian dies.",
+  "stages": [
+   {"label": "Break into the tomb, kill the guardian, go inside", "records": ["records/triggervolumesgdx2/boxtrigger_oneshot_areag_korvaaktomb_inside.dbr"], "until": "AREAG_KORVAAKTOMB_OPENED"}]},
+ {"quest": "quests/gdareag/mq_b01_gatheringessence.qst", "task": 2733692160, "objective": 0,
+  "why": "Helper shows nothing (only Alain for objective 1); the Watchers that drop the blood are script-spawned at ten fixed points in Temple of Osyr and the Cairan Docks.",
+  "stages": [
+   {"label": "Infused Animated Watchers: gather 3 blood", "records": ["records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_01.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_02.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_03.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_04.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_05.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_06.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_07.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_08.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_09.dbr", "records/scriptentitiesgdx2/areag_bysmiel_statuequestdropper_10.dbr"], "until": "item:records/items/questitems/quest_areag_bysmielstatueessence.dbr*3"}]},
+ {"quest": "quests/gdareag/mq_d01_cleansethecorrupted.qst", "task": 3207727360, "objective": 0,
+  "why": "Helper shows nothing; the monsters are script-spawned at five fixed points (only for Dreeg followers).",
+  "stages": [
+   {"label": "Guardians of Ishtal (15)", "records": ["records/scriptentitiesgdx2/areag_dreegcorruption_wraiths_01.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_wraiths_02.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_wraiths_03.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_wraiths_04.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_wraiths_05.dbr"], "until": "AREAG_DREEGCORRUPTED01_ALLKILLED"}]},
+ {"quest": "quests/gdareag/mq_d01_cleansethecorrupted.qst", "task": 3207727360, "objective": 1,
+  "why": "Helper shows nothing; the monsters are script-spawned at five fixed points (only for Dreeg followers).",
+  "stages": [
+   {"label": "Packhounds of Galfang (15)", "records": ["records/scriptentitiesgdx2/areag_dreegcorruption_hounds_01.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_hounds_02.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_hounds_03.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_hounds_04.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_hounds_05.dbr"], "until": "AREAG_DREEGCORRUPTED02_ALLKILLED"}]},
+ {"quest": "quests/gdareag/mq_d01_cleansethecorrupted.qst", "task": 3207727360, "objective": 2,
+  "why": "Helper shows nothing; the monsters are script-spawned at five fixed points (only for Dreeg followers).",
+  "stages": [
+   {"label": "Okaloth's Unchained (15)", "records": ["records/scriptentitiesgdx2/areag_dreegcorruption_armor_01.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_armor_02.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_armor_03.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_armor_04.dbr", "records/scriptentitiesgdx2/areag_dreegcorruption_armor_05.dbr"], "until": "AREAG_DREEGCORRUPTED03_ALLKILLED"}]},
+ {"quest": "quests/gdareag/sq_02_threebrothers.qst", "task": 2724552704, "objective": 0,
+  "why": "Helper shows nothing; the source of the binding spell is the Mad Priest deeper in the Sandblown Ruins (SandTemple_B03).",
+  "stages": [
+   {"label": "Tirgan, the Mad Priest", "records": ["records/creatures/enemies/boss&quest/human_boundspirits_01.dbr"], "until": "AREAG_BOUNDSPIRITS_BOSSKILLED"}]},
+ {"quest": "quests/gdareag/sq_04_korvaaksmessenger.qst", "task": 2357393152, "objective": 0,
+  "why": "Helper marks only the Pit of Atonement entrance, not the boss inside (the records bound to the quest, _02/_02b, are never placed).",
+  "stages": [
+   {"label": "Okaloth, the Messenger", "records": ["records/creatures/enemies/boss&quest/korvaakmessenger_01.dbr", "records/creatures/enemies/boss&quest/korvaakmessenger_01b.dbr"], "until": "AREAG_KORVAAKMESSENGER_KILLED"}]},
+ {"quest": "quests/gdareag/sq_13_riggsquest_01.qst", "task": 3207727360, "objective": 3,
+  "why": "Helper marks Riggs for \"Open the way to the Lost Oasis\"; the way is opened at the Forgotten Passage barrier with all three Seals.",
+  "stages": [
+   {"label": "Forgotten Passage: use the three Seals", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areag_tombofhereticblockade.dbr"], "until": "AREAG_LOSTOASIS_OPEN"}]},
+ {"quest": "quests/gdareag/sq_dreeg_01.qst", "task": 2672081920, "objective": 1,
+  "why": "Helper marks the Tomb of Nephos entrance; the Hexstone is used on a barrier inside the tomb (AshValley_A01).",
+  "stages": [
+   {"label": "Sorcerous Barrier: use the Hexstone", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areag_madwitchblockade.dbr"], "until": "AREAG_MADWITCHBLOCKADE_CLEARED"}]},
+ {"quest": "quests/gdareag/sq_endlessdungeon_01.qst", "task": 352436320, "objective": 0,
+  "why": "Helper shows nothing; the Shattered Realm is entered through Mazaan at the Conclave of the Three.",
+  "stages": [
+   {"label": "Mazaan: enter the Shattered Realm", "records": ["records/endlessdungeon/creatures/npcs/npc_dungeon_01a.dbr", "records/endlessdungeon/creatures/npcs/npc_dungeon_01b.dbr"], "until": "ENDLESSDUNGEON_NORMAL_SHARDPROGRESS01"}]},
+ {"quest": "quests/gdareag/sq_endlessdungeon_02.qst", "task": 352436320, "objective": 0,
+  "why": "Helper shows nothing; the Shattered Realm is entered through Mazaan at the Conclave of the Three.",
+  "stages": [
+   {"label": "Mazaan: enter the Shattered Realm", "records": ["records/endlessdungeon/creatures/npcs/npc_dungeon_01a.dbr", "records/endlessdungeon/creatures/npcs/npc_dungeon_01b.dbr"], "until": "ENDLESSDUNGEON_NORMAL_SHARDPROGRESS02"}]},
+ {"quest": "quests/gdareag/sq_endlessdungeon_03.qst", "task": 352436320, "objective": 0,
+  "why": "Helper shows nothing; the Shattered Realm is entered through Mazaan at the Conclave of the Three.",
+  "stages": [
+   {"label": "Mazaan: enter the Shattered Realm", "records": ["records/endlessdungeon/creatures/npcs/npc_dungeon_01a.dbr", "records/endlessdungeon/creatures/npcs/npc_dungeon_01b.dbr"], "until": "ENDLESSDUNGEON_NORMAL_SHARDPROGRESS03"}]},
+ {"quest": "quests/gdareag/sq_endlessdungeon_04.qst", "task": 352436320, "objective": 0,
+  "why": "Helper shows nothing; the Shattered Realm is entered through Mazaan at the Conclave of the Three.",
+  "stages": [
+   {"label": "Mazaan: enter the Shattered Realm", "records": ["records/endlessdungeon/creatures/npcs/npc_dungeon_01a.dbr", "records/endlessdungeon/creatures/npcs/npc_dungeon_01b.dbr"], "until": "ENDLESSDUNGEON_NORMAL_SHARDPROGRESS04"}]},
+ {"quest": "quests/gdareah/mq_06a_ugdenbog.qst", "task": 3585352192, "objective": 0,
+  "why": "Ugdenbog is closed until the Aetherial barrier north of Burrwitch is purged with Creed's pendant (Act of Malmouth quest Desperate Measures). The helper leads straight to Bargoll behind it.",
+  "stages": [
+   {"label": "Inquisitor Creed: get his pendant", "records": ["records/creatures/npcs/questnpcs/gdareae/npc_inquisitorcreed_01.dbr", "records/creatures/npcs/questnpcs/gdaread/npc_inquisitorcreed_02.dbr"], "until": "item:records/items/questitems/quest_areae_creedsrune.dbr"},
+   {"label": "Aether Barrier north of Burrwitch", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areae_burrwitchblockade.dbr"], "until": "AREAE_BURRWITCHBLOCKADE_CLEARED"}]},
+ {"quest": "quests/gdareah/mq_06c_void.qst", "task": 3207727360, "objective": 0,
+  "why": "The World Tear opens only after Blood of Ch'thon is offered at three Blood Basins in the Dread Wastes. The helper leads to the boss inside the closed Tear.",
+  "stages": [
+   {"label": "Blood Basin 1: offer Blood of Ch'thon", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_worldtear_brazier_01.dbr"], "until": ["AREAH_WORLDTEAR_BRAZIER_01", "AREAH_WORLDTEAR_UNLOCKED"], "together": true},
+   {"label": "Blood Basin 2", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_worldtear_brazier_03.dbr"], "until": ["AREAH_WORLDTEAR_BRAZIER_03", "AREAH_WORLDTEAR_UNLOCKED"], "together": true},
+   {"label": "Blood Basin 3", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_worldtear_brazier_02.dbr"], "until": ["AREAH_WORLDTEAR_BRAZIER_02", "AREAH_WORLDTEAR_UNLOCKED"], "together": true}]},
+ {"quest": "quests/gdareah/mq_07_roofoftheworld.qst", "task": 1053833664, "objective": 0,
+  "why": "Prodromus is spawned by script at the Roof of the World entrance. The helper offers only area-link markers (some back at the Dread Wastes) instead of the boss spot.",
+  "stages": [
+   {"label": "Prodromus, Herald of the End", "records": ["records/scriptentitiesgdx3/areah_prodromus_boss.dbr"]}]},
+ {"quest": "quests/gdareah/mq_08_greatbeast.qst", "task": 1903415168, "objective": 1,
+  "why": "Beronath only appears when the player blows the Horn of Igvar. The helper leads to the Ascend to the Roof of the World marker far from the horn.",
+  "stages": [
+   {"label": "Blow the Horn of Igvar", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_beronathhorn_01.dbr", "records/scriptentitiesgdx3/areah_beronathhorn_01.dbr"], "until": "AREAH_BERONATH_KILLED"}]},
+ {"quest": "quests/gdareah/sq_02_cleansetheland.qst", "task": 3437812736, "objective": 0,
+  "why": "Each shrine needs a Frozen Aster offering, which the quest file does not list. The helper leads to the shrine even with none in inventory.",
+  "stages": [
+   {"label": "Frozen Aster (from Frozen Bloom)", "records": ["records/items/lootchests/breakables/a302_frozenbloomb01_break.dbr", "records/items/lootchests/breakables/a302_frozenbloomb02_break.dbr", "records/items/lootchests/breakables/a302_frozenbloomb03_break.dbr"], "until": "item:records/items/crafting/materials/craft_frozenaster.dbr"},
+   {"label": "Voldur River shrine: offer Frozen Aster", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_cleansetheland_shrine_01.dbr"], "until": "AREAH_SHRINE01_ACTIVE"}]},
+ {"quest": "quests/gdareah/sq_02_cleansetheland.qst", "task": 3437812736, "objective": 1,
+  "why": "Each shrine needs a Frozen Aster offering, which the quest file does not list. The helper leads to the shrine even with none in inventory.",
+  "stages": [
+   {"label": "Frozen Aster (from Frozen Bloom)", "records": ["records/items/lootchests/breakables/a302_frozenbloomb01_break.dbr", "records/items/lootchests/breakables/a302_frozenbloomb02_break.dbr", "records/items/lootchests/breakables/a302_frozenbloomb03_break.dbr"], "until": "item:records/items/crafting/materials/craft_frozenaster.dbr"},
+   {"label": "Ulo's Springs shrine: offer Frozen Aster", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_cleansetheland_shrine_02.dbr"], "until": "AREAH_SHRINE02_ACTIVE"}]},
+ {"quest": "quests/gdareah/sq_02_cleansetheland.qst", "task": 3437812736, "objective": 2,
+  "why": "Each shrine needs a Frozen Aster offering, which the quest file does not list. The helper leads to the shrine even with none in inventory.",
+  "stages": [
+   {"label": "Frozen Aster (from Frozen Bloom)", "records": ["records/items/lootchests/breakables/a302_frozenbloomb01_break.dbr", "records/items/lootchests/breakables/a302_frozenbloomb02_break.dbr", "records/items/lootchests/breakables/a302_frozenbloomb03_break.dbr"], "until": "item:records/items/crafting/materials/craft_frozenaster.dbr"},
+   {"label": "Dread Wastes shrine: offer Frozen Aster", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_cleansetheland_shrine_03.dbr"], "until": "AREAH_SHRINE03_ACTIVE"}]},
+ {"quest": "quests/gdareah/sq_06_differenthunger.qst", "task": 352436320, "objective": 1,
+  "why": "Chieftain Scorv lives behind a glacier that melts for whoever carries a Magma Sphere.",
+  "stages": [
+   {"part": "Magma Sphere"},
+   {"label": "Glacier: walk up with the Magma Sphere", "records": ["records/triggervolumesgdx3/boxtrigger_oneshot_glacier_ravager.dbr"], "until": "GLACIER_RAVAGER"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_06_differenthunger.qst", "task": 383838944, "objective": 1,
+  "why": "Chieftain Scorv lives behind a glacier that melts for whoever carries a Magma Sphere.",
+  "stages": [
+   {"part": "Magma Sphere"},
+   {"label": "Glacier: walk up with the Magma Sphere", "records": ["records/triggervolumesgdx3/boxtrigger_oneshot_glacier_ravager.dbr"], "until": "GLACIER_RAVAGER"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_07_scorv.qst", "task": 352436320, "objective": 0,
+  "why": "Chieftain Scorv lives behind a glacier that melts for whoever carries a Magma Sphere.",
+  "stages": [
+   {"part": "Magma Sphere"},
+   {"label": "Glacier: walk up with the Magma Sphere", "records": ["records/triggervolumesgdx3/boxtrigger_oneshot_glacier_ravager.dbr"], "until": "GLACIER_RAVAGER"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_07_scorv.qst", "task": 1201475712, "objective": 0,
+  "why": "Chieftain Scorv lives behind a glacier that melts for whoever carries a Magma Sphere.",
+  "stages": [
+   {"part": "Magma Sphere"},
+   {"label": "Glacier: walk up with the Magma Sphere", "records": ["records/triggervolumesgdx3/boxtrigger_oneshot_glacier_ravager.dbr"], "until": "GLACIER_RAVAGER"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_16_blacklodge.qst", "task": 2733692160, "objective": 0,
+  "why": "Each room of the lodge is locked until you answer the riddle from Belladonna in it; the helper points at the final boss room through closed doors.",
+  "stages": [
+   {"label": "Room 1: answer Belladonna (opens the way on)", "records": ["records/creatures/npcs/questnpcs/gdareah/npc_blacklodge_girl_01b.dbr"], "until": ["AREAH_BLACKLODGE_RIDDLE01_PASSED", "AREAH_BLACKLODGE_RIDDLE01_FAILED"]},
+   {"label": "Room 2: answer Belladonna", "records": ["records/creatures/npcs/questnpcs/gdareah/npc_blacklodge_girl_01c.dbr"], "until": ["AREAH_BLACKLODGE_RIDDLE02_PASSED", "AREAH_BLACKLODGE_RIDDLE02_FAILED"]},
+   {"label": "Room 3: answer Belladonna", "records": ["records/creatures/npcs/questnpcs/gdareah/npc_blacklodge_girl_01d.dbr"], "until": ["AREAH_BLACKLODGE_RIDDLE03_PASSED", "AREAH_BLACKLODGE_RIDDLE03_FAILED"]},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_23_avianmonolith.qst", "task": 2882855680, "objective": 0,
+  "why": "The Runed Orb is behind the Aurora Peaks 02 glacial wall; with that wall blocked in the walk map it is unreachable. The helper leads straight to the orb.",
+  "stages": [
+   {"part": "Magma Sphere"},
+   {"label": "Glacial Wall (Aurora Peaks)", "records": ["records/triggervolumesgdx3/boxtrigger_oneshot_glacier_aurorapeaks02.dbr"], "until": "GLACIER_AURORAPEAKS02"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_26_berserkerarmor_02.qst", "task": 3964424192, "objective": 0,
+  "why": "Rinn'Valgoth is in the Dread Wastes, behind the northern Kurnhold gate that stays shut until the chieftain grants passage (mq_04). The quest can be held before that and the helper routes through the gate.",
+  "stages": [
+   {"label": "High Chieftain: open the northern gate out of Kurnhold", "records": ["records/creatures/npcs/questnpcs/gdareah/npc_kurnchieftain_01.dbr"], "until": "AREAH_KURNHOLD_EXITOPEN"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_26_berserkerarmor_02.qst", "task": 3964424192, "objective": 1,
+  "why": "Grul'Thunn is in the Dread Wastes, behind the northern Kurnhold gate that stays shut until the chieftain grants passage (mq_04). The quest can be held before that and the helper routes through the gate.",
+  "stages": [
+   {"label": "High Chieftain: open the northern gate out of Kurnhold", "records": ["records/creatures/npcs/questnpcs/gdareah/npc_kurnchieftain_01.dbr"], "until": "AREAH_KURNHOLD_EXITOPEN"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_26_berserkerarmor_02.qst", "task": 3964424192, "objective": 3,
+  "why": "The Tainted Meat droppers are in the Dread Wastes, behind the northern Kurnhold gate that stays shut until the chieftain grants passage (mq_04). The quest can be held before that and the helper routes through the gate.",
+  "stages": [
+   {"label": "High Chieftain: open the northern gate out of Kurnhold", "records": ["records/creatures/npcs/questnpcs/gdareah/npc_kurnchieftain_01.dbr"], "until": "AREAH_KURNHOLD_EXITOPEN"},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_26_berserkerarmor_02.qst", "task": 3964424192, "objective": 4, "after": [0, 1, 2, 3],
+  "why": "The reforged blade is made at the Purifying Altar, but the helper points this objective at Skald Atolka at the wayfinder camp, who is not there until the blade exists.",
+  "stages": [
+   {"label": "Purifying Altar: reforge the blade", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_burntofferingsaltar_01.dbr", "records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_burntofferingsaltar_02.dbr"], "until": "item:records/items/questitems/quest_areah_berserker_swordrepaired_01.dbr"}]},
+ {"quest": "quests/gdareah/sq_27_berserkerarmor_03.qst", "task": 352436320, "objective": 0,
+  "why": "Same as the previous step: the mark stays at the temple entrance while the boss fight is in the third temple level.",
+  "stages": [
+   {"label": "Obsidian Swordsman: take the necklace", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_obsidianswordsman_01.dbr"], "until": "item:records/items/questitems/quest_areah_berserker_toothnecklace_01.dbr"}]},
+ {"quest": "quests/gdareah/sq_27_berserkerarmor_03.qst", "task": 3964424192, "objective": 0,
+  "why": "The helper marks the temple entrance, so inside the dungeon it points back out instead of to the swordsman in Ruins 03.",
+  "stages": [
+   {"label": "The Obsidian Swordsman, deep in Drak Kamur", "records": ["records/creatures/npcs/questnpcs/interactiveobjects/npc_areah_obsidianswordsman_01.dbr"], "until": "AREAH_BERSERKERBOSS_ACTIVE"}]},
+ {"quest": "quests/gdareah/sq_28_battlefieldspoils.qst", "task": 352436320, "objective": 0,
+  "why": "The stash opens only with all four seal pieces, each in its own crate nearby; the helper leads straight to the stash.",
+  "stages": [
+   {"label": "Erulian Seal piece 1 (crate)", "records": ["records/items/lootchests/questchests/areah_battlefieldspoils_seal_01_break.dbr"], "until": "item:records/items/questitems/quest_areah_erulanseal_01.dbr", "together": true},
+   {"label": "Erulian Seal piece 2 (crate)", "records": ["records/items/lootchests/questchests/areah_battlefieldspoils_seal_02_break.dbr"], "until": "item:records/items/questitems/quest_areah_erulanseal_02.dbr", "together": true},
+   {"label": "Erulian Seal piece 3 (crate)", "records": ["records/items/lootchests/questchests/areah_battlefieldspoils_seal_03_break.dbr"], "until": "item:records/items/questitems/quest_areah_erulanseal_03.dbr", "together": true},
+   {"label": "Erulian Seal piece 4 (crate)", "records": ["records/items/lootchests/questchests/areah_battlefieldspoils_seal_04_break.dbr"], "until": "item:records/items/questitems/quest_areah_erulanseal_04.dbr", "together": true},
+   {"own": true}]},
+ {"quest": "quests/gdareah/sq_ascensionaltar.qst", "task": 352436320, "objective": 0,
+  "why": "The helper shows nothing, though the altar is placed in Kurnhold next to Runekeeper Jornn.",
+  "stages": [
+   {"label": "Altar of Ascension beside Runekeeper Jornn", "records": ["records/interactive/ascendantaltar.dbr"], "until": "ASCENSION_UNLOCKED"}]},
+ {"quest": "quests/gdareah/sq_dranghouldrum.qst", "task": 834753792, "objective": 0,
+  "why": "The helper shows nothing. The journal puts the drums outside the gates of Drang'Gal Fortress; the drum object itself is not in the placement data.",
+  "stages": [
+   {"label": "War drums at the Drang'Gal Gate", "records": ["records/level art/doorsinterior/door_dranghouldungeon_01a.dbr"], "until": "DRANGHOULROGUELIKE_DRUMSFINISHED"}]},
+ {"quest": "quests/gdareah/sq_kurn_02_oldalliances.qst", "task": 3340795904, "objective": 0, "blocks": [1],
+  "why": "A glacier blocks the road. It melts for whoever carries a Magma Sphere, which the altar makes from an Inert Sphere and 10 Tainted Meat.",
+  "stages": [
+   {"part": "Magma Sphere"},
+   {"label": "Glacier: walk up with the Magma Sphere", "records": ["records/triggervolumesgdx3/boxtrigger_oneshot_glacier_dranghoul.dbr"], "until": "GLACIER_DRANGHOUL"}]},
+ {"quest": "quests/gdareah/sq_kurn_04_dranggalfortress.qst", "task": 352436320, "objective": 0,
+  "why": "No mark at all for Kruul's Skull, which comes from the boss deeper in the Drang'Gal dungeon.",
+  "stages": [
+   {"label": "Drang'Gal Gate (Kruul is inside)", "records": ["records/level art/doorsinterior/door_dranghouldungeon_01a.dbr"], "until": "item:records/items/questitems/quest_areah_kruulskull.dbr"}]},
+ {"quest": "quests/gdareah/sq_kurn_04_dranggalfortress.qst", "task": 2781586688, "objective": 0,
+  "why": "No mark at all. Kollchok is in the Drang'Gal Fortress roguelike dungeon, reached through the Drang'Gal Gate (needs a skeleton key).",
+  "stages": [
+   {"label": "Drang'Gal Gate", "records": ["records/level art/doorsinterior/door_dranghouldungeon_01a.dbr"]}]},
+ {"quest": "quests/gdareah/sq_logs.qst", "task": 352436320, "objective": 0,
+  "why": "The helper shows nothing; the step is finished by trading Wood Chips to Rik'Rik.",
+  "stages": [
+   {"label": "Wood Chips (50) from Kastorran", "records": ["records/creatures/enemies/beaverriver_a01u.dbr", "records/creatures/enemies/beaverriver_b01u.dbr", "records/creatures/enemies/beavertundra_a01u.dbr", "records/creatures/enemies/beavertundra_b01u.dbr", "records/creatures/enemies/beavermoundriver_a01u.dbr", "records/creatures/enemies/beavermoundtundra_a01u.dbr"], "until": "item:records/items/questitems/quest_areah_woodchip.dbr*50"},
+   {"label": "Trade chips to Rik'Rik", "records": ["records/creatures/npcs/flavornpcs/gdareah/npc_beaver_01.dbr"], "until": "AREAH_BEAVERTRADE01FINISHED"}]},
+ {"quest": "quests/gdareah/sq_potions.qst", "task": 834753792, "objective": 0,
+  "why": "The helper shows nothing, though the cauldron to discover is in Kurnhold.",
+  "stages": [
+   {"label": "Alchemy Cauldron in Kurnhold", "records": ["records/creatures/npcs/merchants/areah_cauldrona01.dbr"], "until": "POTIONCRAFTING_UNLOCKED"}]},
+ {"quest": "quests/gdareah/sq_potionsugdenbog.qst", "task": 834753792, "objective": 0,
+  "why": "The helper shows nothing for Ugdenbloom; it drops from the swamp golems and plants in Ugdenbog.",
+  "stages": [
+   {"label": "Ugdenbloom (3): swamp creatures", "records": ["records/creatures/enemies/swampgolem_b01.dbr", "records/creatures/enemies/swampgolem_c01.dbr", "records/creatures/enemies/livingplant_b00_nophase2.dbr"], "until": "item:records/items/crafting/materials/craft_ugdenbloom.dbr*3"}]},
+ {"quest": "quests/mq_burrwitch.qst", "task": 336507232, "objective": 0,
+  "why": "Shows nothing. The token comes from a scripted wave event at the Burrwitch riftgate (all waves and the hero killed).",
+  "stages": [
+   {"label": "Burrwitch riftgate: clear the waves", "records": ["records/storyelements/scriptentity/dc_burrwitchriftgate.dbr"], "until": "BURRWITCH_PORTAL_CLEARED"}]},
+ {"quest": "quests/mq_prisonentry.qst", "task": 827684800, "objective": 0,
+  "why": "Shows nothing; the step is talking to Rook, and the inner prison gate stays shut until then.",
+  "stages": [
+   {"label": "Rook, gate keeper", "records": ["records/creatures/npcs/flavornpcs/devilscrossing/gateguard01.dbr"], "until": "DC_PRISON_GUARD"}]},
+ {"quest": "quests/mq_spiritguide.qst", "task": 827684800, "objective": 0,
+  "why": "Shows nothing; the step is talking to Sahdina in Devil's Crossing.",
+  "stages": [
+   {"label": "Sahdina", "records": ["records/creatures/npcs/flavornpcs/devilscrossing/npc_spiritguide_01.dbr"], "until": "SPIRITGUIDE_SERVICE"}]},
+ {"quest": "quests/sq_lost_apprentice.qst", "task": 4055106304, "objective": 0,
+  "why": "Offers three generic \"Stairs Down\" places; Darlet is in one specific Burrwitch cellar (CellarBurrwitch_B02).",
+  "stages": [
+   {"label": "Darlet's cellar", "records": ["records/creatures/npcs/questnpcs/npc_captiveinventor.dbr"], "until": "KASPAROV_APPRENTICE_FOUND"}]},
+ {"quest": "quests/sq_roverrescue.qst", "task": 1741489792, "objective": 0,
+  "why": "Shows nothing; the token comes from talking to Jasper in the Wightmire cave.",
+  "stages": [
+   {"label": "Jasper (captive rovers in the Wightmire mine)", "records": ["records/creatures/npcs/flavornpcs/devilscrossing/npc_roverjasper_01.dbr"], "until": "ROVER_RESCUED"}]},
+ {"quest": "quests/sq_slithnecklaces.qst", "task": 2153124608, "objective": 0,
+  "why": "Shows nothing for collecting necklaces, although slith shamans (with fixed spawn areas in Wightmire) drop them.",
+  "stages": [
+   {"label": "Slith shamans (3 necklaces)", "records": ["records/creatures/enemies/slitha_shaman_b01.dbr", "records/creatures/enemies/slitha_shaman_b02.dbr", "records/creatures/enemies/slitha_shaman_c01.dbr", "records/creatures/enemies/slitha_shaman_c02.dbr", "records/creatures/enemies/boss&quest/slith_wightmirecave01.dbr"], "until": "item:records/items/questitems/quest_slithnecklace.dbr*3"}]},
+ {"quest": "quests/sq_witchgods.qst", "task": 1523265920, "objective": 3,
+  "why": "Shows nothing for finding the Temple of the Three. The player must interact with the Marked Stone door while holding all three runestones.",
+  "stages": [
+   {"label": "Temple door (Marked Stone), click with all 3 runestones", "records": ["records/level art/doorsinterior/door_witchgods_stonedoor_03.dbr"], "until": "WITCHGODS_TEMPLE_UNLOCKED"}]}
+]}
