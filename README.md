@@ -173,7 +173,7 @@ Build without installing: `./build.sh`. Run all tests after an install: `tests/r
 
 ## About this project
 
-I made this for my own game, with Claude (an AI agent) writing most of the code, and tested it by playing: hardcore, on Ultimate.
+I made this for my own game, heavily assisted by Claude (an AI agent), and tested it by playing: hardcore, on Ultimate.
 I'm sharing it because it might save you some time too, but I can't promise support. Found a quest it gets wrong? Issues and forks are welcome.
 
 ## Credits and license
